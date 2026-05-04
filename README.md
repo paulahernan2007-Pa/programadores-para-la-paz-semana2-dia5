@@ -1,27 +1,6 @@
 # Programadores para la Paz – Semana 2 Día 5
 
 ## Actividad
-Formulario “Participa”, checklist de accesibilidad y reflexión de verificación responsable.
-
-## Objetivo
-Construir o ajustar un formulario web básico orientado a la participación comunitaria, aplicando criterios de accesibilidad, lenguaje claro, minimización de datos y verificación responsable de la información.
-
-## Instrucción importante sobre ramas
-
-No trabajes directamente sobre la rama main.
-
-Cada estudiante debe crear una rama propia con el siguiente formato:
-
-nombres_apellidos
-
-Ejemplo:
-
-maria_gomez
-carlos_rodriguez
-ana_martinez_perez
-
-## Evidencia de la actividad
-
 La evidencia se registra únicamente con el push de tu rama personal en GitHub.
 
 No debes entregar archivos adicionales.

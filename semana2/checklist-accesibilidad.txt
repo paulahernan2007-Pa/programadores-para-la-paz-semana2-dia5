@@ -1,35 +1,37 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Paula Andrea Alvarez Hernández 
+Fecha:3 de mayo de 20026
+Nombre de la rama: PAULA-ALVAREZ 
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta:Sí, el título "Formulario Participa" es directo y visible.
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta:Sí, el texto inicial indica que los datos se usarán con fines de participación y organización comunitaria.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta:Sí, cada campo tiene su etiqueta correspondiente arriba (Nombre, Propuesta o mensaje, etc.).
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta:Sí, utiliza términos cotidianos y fáciles de entender para cualquier ciudadano
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: Sí, solo pide el nombre y la propuesta; el contacto es opcional
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta:Sí, el campo de "Propuesta o mensaje" es más grande, facilitando la escritura de textos largos.
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta:Sí, incluye un checkbox de aceptación para el uso de la información
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta:Sí, el texto "Enviar participación" indica exactamente qué pasará al hacer clic.
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta:Sí, el contraste entre el texto negro y el fondo gris claro/blanco es bueno.
 
-10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
+10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?Aumentaría el tamaño de la casilla de consentimiento (checkbox), ya que se ve muy pequeña para personas con dificultades motrices o que usan el celular.
 Respuesta:
+conclusión 
+El Formulario Participa destaca por su diseño funcional y su enfoque en la inclusión ciudadana. Tras evaluar los diez puntos del checklist, se concluye que la herramienta cumple con los estándares básicos de usabilidad, ya que presenta una estructura organizada, un lenguaje cercano y respeta la privacidad del usuario al no solicitar datos sensibles obligatorios.La fortaleza del formulario reside en su claridad comunicativa: el usuario sabe exactamente qué está llenando y para qué se utilizarán sus propuestas. Sin embargo, para alcanzar un nivel óptimo de accesibilidad universal, es recomendable realizar ajustes técnicos menores, como aumentar el tamaño de los elementos interactivos (casillas de verificación) y asegurar que el diseño sea totalmente adaptable a personas con limitaciones visuales o motrices. En definitiva, es una base sólida que facilita la comunicación directa entre la comunidad y los organizadores de manera transparente y eficiente.
